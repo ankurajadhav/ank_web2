@@ -1,0 +1,27 @@
+
+h1 {
+    color: #2c3e50;       
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-top: 50px;
+}
+
+p {
+    color: #34495e;       
+    font-size: 18px;
+    text-align: center;
+    line-height: 1.6;
+    font-family: Arial, sans-serif;
+}
+
+footer {
+    margin-top: 80px;
+    text-align: center;
+}
+
+/* Signature text styling */
+.signature {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 5px 0;
+}
